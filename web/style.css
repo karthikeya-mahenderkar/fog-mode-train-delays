@@ -104,6 +104,7 @@ table.trains { width: 100%; border-collapse: collapse; }
 .trains tr[aria-selected="true"] td:first-child { box-shadow: inset 4px 0 0 var(--action); }
 .trains .time { font-size: 18px; font-weight: 600; white-space: nowrap; }
 .trains .late { color: var(--tight); font-size: 14px; display: block; }
+.trains .alt { color: var(--muted); font-size: 13px; font-weight: 400; display: block; }
 .trains .gap.short { color: var(--tight); font-weight: 600; }
 .trains tr.cancelled td { color: var(--muted); text-decoration: line-through; cursor: default; }
 @media (max-width: 600px) {

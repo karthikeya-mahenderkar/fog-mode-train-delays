@@ -64,7 +64,8 @@ Resources:
         - Statement:
             - Effect: Allow
               Action: sns:GetSubscriptionAttributes
-              Resource: !Sub ${AlertsTopic}:*
+              # SNS authorizes this call against the topic ARN, not the subscription ARN.
+              Resource: [!Ref AlertsTopic, !Sub "${AlertsTopic}:*"]
             - Effect: Allow
               Action: scheduler:DeleteSchedule
               Resource: !Sub arn:${AWS::Partition}:scheduler:${AWS::Region}:${AWS::AccountId}:schedule/${CheckScheduleGroup}/*
@@ -116,7 +117,8 @@ Resources:
               Resource: !Ref AlertsTopic
             - Effect: Allow
               Action: sns:GetSubscriptionAttributes
-              Resource: !Sub ${AlertsTopic}:*
+              # SNS authorizes this call against the topic ARN, not the subscription ARN.
+              Resource: [!Ref AlertsTopic, !Sub "${AlertsTopic}:*"]
             - Effect: Allow
               Action: [scheduler:CreateSchedule, scheduler:DeleteSchedule]
               Resource: !Sub arn:${AWS::Partition}:scheduler:${AWS::Region}:${AWS::AccountId}:schedule/${CheckScheduleGroup}/*

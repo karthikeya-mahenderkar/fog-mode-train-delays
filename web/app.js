@@ -466,7 +466,7 @@ function renderLeg(which) {
 
 /** A timetable: one row per train; click a row (or focus it and press Enter) to choose it. */
 function trainTable(options, selected, onPick, arrivalForGap) {
-  const head = ["Train", "Departs", "Arrives", "Track"].concat(arrivalForGap ? ["Time to change"] : []);
+  const head = ["Train", "Departs (Helsinki)", "Arrives (Helsinki)", "Track"].concat(arrivalForGap ? ["Time to change"] : []);
   return el("table", { class: "trains" },
     el("thead", {}, el("tr", {}, head.map((h) => el("th", { scope: "col" }, h)))),
     el("tbody", {}, options.map((o) => {
@@ -478,9 +478,9 @@ function trainTable(options, selected, onPick, arrivalForGap) {
                         onkeydown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } } },
         el("td", { "data-l": "Train" }, badge(o.label), o.label.split(" ").slice(1).join(" "),
           o.cancelled ? el("span", { class: "late" }, "Cancelled") : null),
-        el("td", { "data-l": "Departs", class: "time t" }, hel(o.departure),
+        el("td", { "data-l": "Departs", class: "time t" }, hel(o.departure), el("span", { class: "alt" }, `${ist(o.departure)} IST`),
           o.delayMinutes > 0 ? el("span", { class: "late" }, `${o.delayMinutes} min late`) : null),
-        el("td", { "data-l": "Arrives", class: "time t" }, hel(o.arrival)),
+        el("td", { "data-l": "Arrives", class: "time t" }, hel(o.arrival), el("span", { class: "alt" }, `${ist(o.arrival)} IST`)),
         el("td", { "data-l": "Track" }, o.departureTrack || "–"),
         arrivalForGap ? el("td", { "data-l": "Time to change", class: "gap t" + (gap < 5 ? " short" : "") }, `${gap} min`) : null);
     })));
