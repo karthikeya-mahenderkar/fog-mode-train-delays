@@ -1,0 +1,169 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  Fog Mode, Phase 2: register a two-train journey, check it every minute with live Digitraffic
+  data, and email the passenger when the connection gets tight. Free-tier services only.
+
+Parameters:
+  DigitrafficUser:
+    Type: String
+    Default: fog-mode/0.1
+    Description: Sent as the Digitraffic-User header (Digitraffic asks every app to identify itself).
+
+Globals:
+  Function:
+    Runtime: java21
+    Architectures: [arm64]          # Graviton: same free tier, a little faster for Java
+    MemorySize: 512                 # Java needs some memory to start quickly
+    CodeUri: backend/target/fog-mode-backend.jar
+    Environment:
+      Variables:
+        TABLE_NAME: !Ref JourneysTable
+        TOPIC_ARN: !Ref AlertsTopic
+        SCHEDULE_GROUP: !Ref CheckScheduleGroup
+        DIGITRAFFIC_USER: !Ref DigitrafficUser
+        JAVA_TOOL_OPTIONS: -XX:+TieredCompilation -XX:TieredStopAtLevel=1  # faster cold start
+
+Resources:
+
+  # ---------- data ----------
+
+  JourneysTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      AttributeDefinitions:
+        - { AttributeName: id, AttributeType: S }
+      KeySchema:
+        - { AttributeName: id, KeyType: HASH }
+      # Provisioned, not on-demand: the always-free tier covers 25 read + 25 write units.
+      BillingMode: PROVISIONED
+      ProvisionedThroughput: { ReadCapacityUnits: 5, WriteCapacityUnits: 5 }
+      TimeToLiveSpecification: { AttributeName: expiresAt, Enabled: true }
+
+  AlertsTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      DisplayName: Fog Mode    # shown as the sender name of the alert emails
+
+  CheckScheduleGroup:
+    Type: AWS::Scheduler::ScheduleGroup
+    Properties:
+      Name: !Sub ${AWS::StackName}-checks
+
+  # ---------- the minute-by-minute check ----------
+
+  CheckFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Description: One check of one journey; invoked every minute per journey by EventBridge Scheduler.
+      Handler: fi.fogmode.backend.lambda.CheckHandler::handleRequest
+      Timeout: 30
+      Policies:
+        - DynamoDBCrudPolicy: { TableName: !Ref JourneysTable }
+        - SNSPublishMessagePolicy: { TopicName: !GetAtt AlertsTopic.TopicName }
+        - Statement:
+            - Effect: Allow
+              Action: sns:GetSubscriptionAttributes
+              Resource: !Sub ${AlertsTopic}:*
+            - Effect: Allow
+              Action: scheduler:DeleteSchedule
+              Resource: !Sub arn:${AWS::Partition}:scheduler:${AWS::Region}:${AWS::AccountId}:schedule/${CheckScheduleGroup}/*
+
+  CheckFunctionLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub /aws/lambda/${CheckFunction}
+      RetentionInDays: 7
+
+  # EventBridge Scheduler assumes this role to invoke the check function.
+  SchedulerRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: scheduler.amazonaws.com }
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals: { aws:SourceAccount: !Ref AWS::AccountId }
+      Policies:
+        - PolicyName: invoke-check
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: lambda:InvokeFunction
+                Resource: !GetAtt CheckFunction.Arn
+
+  # ---------- the HTTP API ----------
+
+  ApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Description: "HTTP API: POST /journeys, GET /journeys/{id}, DELETE /journeys/{id}."
+      Handler: fi.fogmode.backend.lambda.ApiHandler::handleRequest
+      Timeout: 20
+      Environment:
+        Variables:
+          CHECK_FUNCTION_ARN: !GetAtt CheckFunction.Arn
+          SCHEDULER_ROLE_ARN: !GetAtt SchedulerRole.Arn
+      Policies:
+        - DynamoDBCrudPolicy: { TableName: !Ref JourneysTable }
+        - Statement:
+            - Effect: Allow
+              Action: sns:Subscribe
+              Resource: !Ref AlertsTopic
+            - Effect: Allow
+              Action: sns:GetSubscriptionAttributes
+              Resource: !Sub ${AlertsTopic}:*
+            - Effect: Allow
+              Action: [scheduler:CreateSchedule, scheduler:DeleteSchedule]
+              Resource: !Sub arn:${AWS::Partition}:scheduler:${AWS::Region}:${AWS::AccountId}:schedule/${CheckScheduleGroup}/*
+            - Effect: Allow
+              Action: iam:PassRole
+              Resource: !GetAtt SchedulerRole.Arn
+
+  ApiFunctionLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub /aws/lambda/${ApiFunction}
+      RetentionInDays: 7
+
+  # A Function URL instead of API Gateway: always free, and enough for three routes.
+  ApiUrl:
+    Type: AWS::Lambda::Url
+    Properties:
+      TargetFunctionArn: !GetAtt ApiFunction.Arn
+      AuthType: NONE
+      Cors:
+        AllowOrigins: ["*"]          # narrow to the Amplify domain in Phase 3
+        AllowMethods: [GET, POST, DELETE]
+        AllowHeaders: [content-type]
+        MaxAge: 300
+
+  # A public URL needs both permissions, each limited to calls that come through the URL.
+  ApiUrlInvokeUrlPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref ApiFunction
+      Action: lambda:InvokeFunctionUrl
+      Principal: "*"
+      FunctionUrlAuthType: NONE
+
+  ApiUrlInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref ApiFunction
+      Action: lambda:InvokeFunction
+      Principal: "*"
+      InvokedViaFunctionUrl: true
+
+Outputs:
+  ApiUrl:
+    Description: Base URL of the API (POST {ApiUrl}journeys)
+    Value: !GetAtt ApiUrl.FunctionUrl
+  AlertsTopicArn:
+    Value: !Ref AlertsTopic
+  JourneysTableName:
+    Value: !Ref JourneysTable

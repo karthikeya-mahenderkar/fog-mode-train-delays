@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fog Mode</title>
+  <meta name="description" content="Watches your train connection in Finland and tells you, calmly, if your change gets tight, with the next train if you miss it.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Inter+Tight:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap">
+      <a class="brand" href="#/">
+        <svg width="34" height="20" viewBox="0 0 34 20" aria-hidden="true">
+          <path d="M8 10h18" stroke="currentColor" stroke-width="3.5"/>
+          <circle cx="8" cy="10" r="5.5" fill="none" stroke="currentColor" stroke-width="3"/>
+          <circle cx="26" cy="10" r="5.5" fill="none" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        Fog Mode
+      </a>
+      <span class="tag">Connection alerts for trains in Finland</span>
+    </div>
+  </header>
+  <div id="notices"></div>
+  <main id="app" aria-live="polite"></main>
+  <footer class="foot">
+    <div class="wrap">
+      Live train data: Fintraffic Digitraffic. Times are shown in Helsinki time and IST. Change times are
+      approximate: they vary from person to person and station to station.
+    </div>
+  </footer>
+</body>
+</html>

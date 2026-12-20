@@ -1,0 +1,6188 @@
+{
+ "description": "SYNTHETIC: R 9671 Kerava\u2192Pasila runs late; connection to U 8573 at Pasila (PSL) is lost",
+ "journey": {
+  "id": "demo-delayed-pasila",
+  "origin": "KE",
+  "leg1Train": 9671,
+  "leg1Date": "2026-12-17",
+  "transfer": "PSL",
+  "leg2Train": 8573,
+  "leg2Date": "2026-12-17",
+  "destination": "LPV"
+ },
+ "start": "2026-12-17T16:05:00.000Z",
+ "end": "2026-12-17T16:40:00.000Z",
+ "frames": [
+  {
+   "capturedAt": "2026-12-17T16:05:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:10:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:14:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:14:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:18:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:19:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:27:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:08:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:10:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:14:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:14:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:18:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:19:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:27:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:10:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:16:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:16:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:20:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:21:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:26:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:26:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:29:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:30:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:34:00.000Z",
+       "differenceInMinutes": 2
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:12:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:16:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:16:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:20:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:21:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:26:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:26:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:29:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:30:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:34:00.000Z",
+       "differenceInMinutes": 2
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:13:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:21:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:25:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:25:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:27:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:27:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:30:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:31:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:35:00.000Z",
+       "differenceInMinutes": 3
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:15:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:18:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:18:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:23:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:26:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:26:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:31:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:36:00.000Z",
+       "differenceInMinutes": 4
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:20:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:23:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:27:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:27:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:29:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:29:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 5
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:21:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:23:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:27:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:27:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:29:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:29:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 5
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:23:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:25:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:30:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:30:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:34:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 6
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:26:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:29:00.000Z",
+       "differenceInMinutes": 7
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:29:00.000Z",
+       "differenceInMinutes": 7
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:31:00.000Z",
+       "differenceInMinutes": 7
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:31:00.000Z",
+       "differenceInMinutes": 7
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:34:00.000Z",
+       "differenceInMinutes": 7
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:35:00.000Z",
+       "differenceInMinutes": 7
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:39:00.000Z",
+       "differenceInMinutes": 7
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:28:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:36:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 9
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:29:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 8
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 8
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:35:00.000Z",
+       "differenceInMinutes": 8
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:36:00.000Z",
+       "differenceInMinutes": 8
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:40:00.000Z",
+       "differenceInMinutes": 8
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:30:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:36:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 9
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:32:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "actualTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 8
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "actualTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 8
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:36:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 9
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:34:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "actualTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 8
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "actualTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 8
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:36:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 9
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:36:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "actualTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 8
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "actualTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 8
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:36:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 9
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "capturedAt": "2026-12-17T16:38:00.000Z",
+   "trains": [
+    {
+     "trainNumber": 9671,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "R",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "KE",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:10:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:12:00.000Z",
+       "differenceInMinutes": 2
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "KRS",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:14:00.000Z",
+       "actualTime": "2026-12-17T16:17:00.000Z",
+       "differenceInMinutes": 3
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:18:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:22:00.000Z",
+       "differenceInMinutes": 4
+      },
+      {
+       "stationShortCode": "TKL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:19:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:24:00.000Z",
+       "differenceInMinutes": 5
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "ML",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:22:00.000Z",
+       "actualTime": "2026-12-17T16:28:00.000Z",
+       "differenceInMinutes": 6
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "actualTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 8
+      },
+      {
+       "stationShortCode": "OLK",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:24:00.000Z",
+       "actualTime": "2026-12-17T16:32:00.000Z",
+       "differenceInMinutes": 8
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:27:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:36:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "7",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:28:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 9
+      },
+      {
+       "stationShortCode": "HKI",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "9",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:32:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 9
+      }
+     ]
+    },
+    {
+     "trainNumber": 8573,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:33:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:33:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:37:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:37:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:38:00.000Z",
+       "commercialStop": true,
+       "actualTime": "2026-12-17T16:38:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:41:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:41:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:46:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:46:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8577,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "E",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:43:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:43:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:47:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:47:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:48:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:48:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:51:00.000Z",
+       "liveEstimateTime": "2026-12-17T16:51:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    },
+    {
+     "trainNumber": 8581,
+     "departureDate": "2026-12-17",
+     "trainType": "HL",
+     "commuterLineID": "U",
+     "cancelled": false,
+     "version": 1,
+     "timeTableRows": [
+      {
+       "stationShortCode": "HKI",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "4",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:53:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:53:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:57:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:57:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "PSL",
+       "type": "DEPARTURE",
+       "trainStopping": true,
+       "commercialTrack": "3",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T16:58:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T16:58:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "ARRIVAL",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "HPL",
+       "type": "DEPARTURE",
+       "trainStopping": false,
+       "commercialTrack": "",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:01:00.000Z",
+       "liveEstimateTime": "2026-12-17T17:01:00.000Z",
+       "differenceInMinutes": 0
+      },
+      {
+       "stationShortCode": "LPV",
+       "type": "ARRIVAL",
+       "trainStopping": true,
+       "commercialTrack": "2",
+       "cancelled": false,
+       "scheduledTime": "2026-12-17T17:06:00.000Z",
+       "commercialStop": true,
+       "liveEstimateTime": "2026-12-17T17:06:00.000Z",
+       "differenceInMinutes": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
