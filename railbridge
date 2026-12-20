@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# Runs the Railbridge command-line demos. Builds the demo jar on first use.
+set -euo pipefail
+DIR="$(cd "$(dirname "$0")" && pwd)"
+JAR="$DIR/demo/target/railbridge-demo.jar"
+BACKEND_JAR="$DIR/backend/target/railbridge-backend.jar"
+
+if [[ "${1:-}" == "serve" ]]; then
+  shift
+  if [[ ! -f "$BACKEND_JAR" ]]; then
+    echo "Building..." >&2
+    mvn -q -f "$DIR/pom.xml" -DskipTests package
+  fi
+  cd "$DIR"
+  exec java -Dfog.web="$DIR/web" -cp "$BACKEND_JAR" app.railbridge.backend.local.LocalServer "${@:-replay}"
+fi
+
+if [[ ! -f "$JAR" ]]; then
+  echo "Building..." >&2
+  mvn -q -f "$DIR/pom.xml" -DskipTests package
+fi
+
+cmd="${1:-help}"
+shift || true
+case "$cmd" in
+  live-eta) main=LiveEtaDemo ;;
+  journey)  main=JourneyDemo ;;
+  record)   main=RecordReplay ;;
+  *)
+    cat <<EOF
+usage:
+  ./railbridge live-eta [STATION] [TRAIN_NUMBER]
+  ./railbridge journey replay <file.json> [ms-per-minute]
+  ./railbridge journey live <origin> <leg1> <transfer> <leg2> <destination> [extra-minutes]
+  ./railbridge record <origin> <leg1> <transfer> <leg2> <destination> <minutes> <out.json>
+  ./railbridge serve [replay [file] [speed] [port] | live [port]]   web page + API on localhost:8080
+EOF
+    exit 1 ;;
+esac
+exec java -cp "$JAR" "app.railbridge.demo.$main" "$@"

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fog Mode phase 1</title>
-<meta name="claude:search" content="A project overview of Fog Mode, a train connection warning engine built for a hackathon. It replays a delayed two-train journey minute by minute on a metro-style line diagram, showing slack, risk state and the alerts sent. It also summarises the architecture, decision rules, test suites and live checks on real Finnish trains. Similar to a project walkthrough or design review page.">
+<title>Railbridge phase 1</title>
+<meta name="claude:search" content="A project overview of Railbridge, a train connection warning engine built for a hackathon. It replays a delayed two-train journey minute by minute on a metro-style line diagram, showing slack, risk state and the alerts sent. It also summarises the architecture, decision rules, test suites and live checks on real Finnish trains. Similar to a project walkthrough or design review page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
@@ -121,7 +121,7 @@ footer p{color:#c9ced8}
 
 <header class="band">
  <div class="wrap">
-  <h1>Fog Mode, phase 1</h1>
+  <h1>Railbridge, phase 1</h1>
   <p class="lead">The local engine, the live Digitraffic client and replay mode are built. All 67 tests pass, and live checks ran on real trains today. Alerts never say "missed" until the connecting train has actually left. Before that, they count down the minutes.</p>
   <div class="figs">
    <div class="fig"><b>67</b><span>tests passing</span></div>
@@ -138,7 +138,7 @@ footer p{color:#c9ced8}
 <section class="band" id="replay" style="padding-top:0">
  <div class="wrap">
   <h2>Watch the engine decide</h2>
-  <p class="mute small">This journey is a synthetic replay with illustrative train numbers. Every number below is real engine output from <code>./fog journey replay</code>.</p>
+  <p class="mute small">This journey is a synthetic replay with illustrative train numbers. Every number below is real engine output from <code>./railbridge journey replay</code>.</p>
   <svg id="map" role="img" aria-label="Line diagram: R 9671 from Kerava to Pasila, then U 8573 from Pasila to Leppävaara"></svg>
   <div class="ctl">
    <button id="prev" type="button" aria-label="Previous minute">◀</button>
@@ -209,7 +209,7 @@ footer p{color:#c9ced8}
     <ul><li><code>RiskEvaluator</code>: slack and the state for this check</li><li><code>HysteresisFilter</code>: decides whether the state change sticks</li><li><code>AlternativeFinder</code>: the next train you can catch</li><li><code>JourneyMonitor</code>: one check, keeps no state</li><li><code>TimeDisplay</code>: Helsinki / IST formatting</li><li><code>TrainDataSource</code>: the interface</li></ul></div>
    <div class="stop"><h3>data</h3><span class="mute small">Jackson + java.net.http</span>
     <ul><li><code>DigitrafficClient</code>: sends the header, handles gzip</li><li><code>TrainMapper</code>: API JSON to engine model</li><li><code>ReplayDataSource</code>: serves recorded frames using a settable clock</li><li><code>ReplayFile</code>: same JSON as the API</li></ul></div>
-   <div class="stop"><h3>demo</h3><span class="mute small">the <code>./fog</code> script</span>
+   <div class="stop"><h3>demo</h3><span class="mute small">the <code>./railbridge</code> script</span>
     <ul><li><code>LiveEtaDemo</code>: live ETAs at a station</li><li><code>JourneyDemo</code>: replay mode or one live check</li><li><code>RecordReplay</code>: capture a real trip</li><li>In phase 2, a Lambda handler replaces this module</li></ul></div>
   </div>
  </div>
@@ -254,12 +254,12 @@ footer p{color:#c9ced8}
     <ul class="plain">
      <li><b>Official station minimums</b> (VR / journey planners): still to research. The per-station table is ready, but today's values are assumptions.</li>
      <li><b>Measured platform pairs</b> such as Pasila 7 → 3: supported in code, but none measured yet, so none are set.</li>
-     <li><b>"I walk slowly / have luggage"</b>: supported as extra minutes per journey (<code>./fog journey live … 2</code>). The UI setting comes in phase 3.</li>
+     <li><b>"I walk slowly / have luggage"</b>: supported as extra minutes per journey (<code>./railbridge journey live … 2</code>). The UI setting comes in phase 3.</li>
      <li><b>Learning from "did you make it?" feedback</b>: a future idea.</li>
     </ul></div>
    <div><h3>Caveats</h3>
     <ul class="plain">
-     <li>The demo replay is hand-built, with illustrative train numbers. Use <code>./fog record</code> to capture a real delayed trip.</li>
+     <li>The demo replay is hand-built, with illustrative train numbers. Use <code>./railbridge record</code> to capture a real delayed trip.</li>
      <li>All thresholds are starting values in <code>policy/*</code>, not tuned on real data yet.</li>
      <li>This machine has Java 25. The build targets 21 with <code>--release 21</code>, so it runs on a Java 21 Lambda.</li>
      <li>The project is not a git repository yet.</li>
@@ -273,16 +273,16 @@ footer p{color:#c9ced8}
   <h2>Run it</h2>
   <p>From <code>~/fog-mode</code>:</p>
   <div class="cmd"><button id="copy" type="button">Copy</button><pre id="cmds">mvn clean install
-./fog live-eta PSL
-./fog journey live TKL 9130 PSL 8331 LPV
-./fog journey replay replays/delayed-pasila.json</pre></div>
+./railbridge live-eta PSL
+./railbridge journey live TKL 9130 PSL 8331 LPV
+./railbridge journey replay replays/delayed-pasila.json</pre></div>
  </div>
 </footer>
 
 <script>
 {
 const D=[{"h":"18:05","i":"21:35","eh":"18:27","c":11,"s":6,"m":0,"a":0,"raw":"SAFE","st":"SAFE"},{"h":"18:06","i":"21:36","eh":"18:27","c":11,"s":6,"m":0,"a":1,"raw":"SAFE","st":"SAFE"},{"h":"18:07","i":"21:37","eh":"18:27","c":11,"s":6,"m":0,"a":2,"raw":"SAFE","st":"SAFE"},{"h":"18:08","i":"21:38","eh":"18:27","c":11,"s":6,"m":0,"a":0,"raw":"SAFE","st":"SAFE"},{"h":"18:09","i":"21:39","eh":"18:27","c":11,"s":6,"m":0,"a":1,"raw":"SAFE","st":"SAFE"},{"h":"18:10","i":"21:40","eh":"18:29","c":9,"s":4,"m":0,"a":0,"raw":"SAFE","st":"SAFE"},{"h":"18:11","i":"21:41","eh":"18:29","c":9,"s":4,"m":0,"a":1,"raw":"SAFE","st":"SAFE"},{"h":"18:12","i":"21:42","eh":"18:29","c":9,"s":4,"m":0,"a":0,"raw":"SAFE","st":"SAFE"},{"h":"18:13","i":"21:43","eh":"18:30","c":8,"s":3,"m":0,"a":1,"raw":"SAFE","st":"SAFE"},{"h":"18:14","i":"21:44","eh":"18:30","c":8,"s":3,"m":0,"a":2,"raw":"SAFE","st":"SAFE"},{"h":"18:15","i":"21:45","eh":"18:31","c":7,"s":1,"m":1,"a":3,"raw":"AT_RISK","st":"AT_RISK","alert":1},{"h":"18:16","i":"21:46","eh":"18:31","c":7,"s":1,"m":1,"a":4,"raw":"AT_RISK","st":"AT_RISK"},{"h":"18:17","i":"21:47","eh":"18:31","c":7,"s":0,"m":2,"a":5,"raw":"AT_RISK","st":"AT_RISK"},{"h":"18:18","i":"21:48","eh":"18:31","c":7,"s":0,"m":2,"a":6,"raw":"AT_RISK","st":"AT_RISK"},{"h":"18:19","i":"21:49","eh":"18:31","c":7,"s":-1,"m":3,"a":7,"raw":"AT_RISK","st":"AT_RISK"},{"h":"18:20","i":"21:50","eh":"18:32","c":6,"s":0,"m":1,"a":3,"raw":"AT_RISK","st":"AT_RISK"},{"h":"18:21","i":"21:51","eh":"18:32","c":6,"s":0,"m":1,"a":4,"raw":"AT_RISK","st":"AT_RISK"},{"h":"18:22","i":"21:52","eh":"18:32","c":6,"s":-1,"m":2,"a":5,"raw":"AT_RISK","st":"AT_RISK"},{"h":"18:23","i":"21:53","eh":"18:33","c":5,"s":0,"m":0,"a":1,"raw":"AT_RISK","st":"AT_RISK"},{"h":"18:24","i":"21:54","eh":"18:33","c":5,"s":0,"m":0,"a":2,"raw":"AT_RISK","st":"AT_RISK"},{"h":"18:25","i":"21:55","eh":"18:33","c":5,"s":-1,"m":1,"a":3,"raw":"AT_RISK","st":"AT_RISK"},{"h":"18:26","i":"21:56","eh":"18:34","c":4,"s":-1,"m":0,"a":2,"raw":"AT_RISK","st":"AT_RISK"},{"h":"18:27","i":"21:57","eh":"18:34","c":4,"s":-2,"m":1,"a":3,"raw":"AT_RISK","st":"AT_RISK"},{"h":"18:28","i":"21:58","eh":"18:36","c":2,"s":-3,"m":0,"a":0,"raw":"VERY_TIGHT","st":"VERY_TIGHT","alert":2},{"h":"18:29","i":"21:59","eh":"18:35","c":3,"s":-2,"m":0,"a":1,"raw":"AT_RISK","st":"VERY_TIGHT","p":"AT_RISK seen once; it needs 2 checks in a row"},{"h":"18:30","i":"22:00","eh":"18:36","c":2,"s":-3,"m":0,"a":2,"raw":"VERY_TIGHT","st":"VERY_TIGHT"},{"h":"18:31","i":"22:01","eh":"18:36","c":2,"s":-4,"m":1,"a":3,"raw":"VERY_TIGHT","st":"VERY_TIGHT"},{"h":"18:32","i":"22:02","eh":"18:36","c":2,"s":-3,"m":0,"a":0,"raw":"VERY_TIGHT","st":"VERY_TIGHT"},{"h":"18:33","i":"22:03","eh":"18:36","c":2,"s":-3,"m":0,"a":1,"raw":"VERY_TIGHT","st":"VERY_TIGHT"},{"h":"18:34","i":"22:04","eh":"18:36","c":2,"s":-3,"m":0,"a":2,"raw":"VERY_TIGHT","st":"VERY_TIGHT"},{"h":"18:35","i":"22:05","eh":"18:36","c":2,"s":-4,"m":1,"a":3,"raw":"VERY_TIGHT","st":"VERY_TIGHT"},{"h":"18:36","i":"22:06","eh":"18:36","c":2,"s":-3,"m":0,"a":0,"raw":"VERY_TIGHT","st":"VERY_TIGHT","arr":1},{"h":"18:37","i":"22:07","eh":"18:36","c":2,"s":-3,"m":0,"a":1,"raw":"VERY_TIGHT","st":"VERY_TIGHT","arr":1},{"h":"18:38","i":"22:08","eh":"18:36","c":2,"s":-3,"m":0,"a":1,"raw":"MISSED","st":"MISSED","arr":1,"gone":1,"alert":3},{"h":"18:39","i":"22:09","eh":"18:36","c":2,"s":-3,"m":0,"a":2,"raw":"MISSED","st":"MISSED","arr":1,"gone":1},{"h":"18:40","i":"22:10","eh":"18:36","c":2,"s":-3,"m":0,"a":3,"raw":"MISSED","st":"MISSED","arr":1,"gone":1}];
-const ALERTS={"1":{"subject":"Fog Mode: tight connection at PSL, 7 min to change","body":"Your connection at PSL is getting tight, but you can make it if you go straight to track 3.\n\nR 9671 arrives at PSL at 18:31 Helsinki / 22:01 IST (live estimate, track 7).\nU 8573 leaves PSL at 18:38 Helsinki / 22:08 IST, in 23 min (track 3).\nTime to reach it after you arrive: 7 min.\n\nWe plan for 5 min here: about 3 min to change trains, plus 2 min to change platform (track 7 → 3).\nThese times are approximate: they vary from person to person and station to station.\nThe latest update for R 9671 is 3 min old, so we added 1 min of caution.\n\nIf you don't make it: E 8577 leaves PSL at 18:48 Helsinki / 22:18 IST (track 3) and arrives at LPV at 18:57 Helsinki / 22:27 IST.\n\nChecked Thu 17 Dec 18:15 Helsinki / Thu 17 Dec 21:45 IST","to":"AT_RISK","at":"18:15"},"2":{"subject":"Fog Mode: hurry at PSL, U 8573 leaves in 10 min","body":"Hurry: U 8573 leaves PSL in 10 min. You will have about 2 min to reach track 3, a little less than the ~3 min it usually takes. Go straight there.\n\nR 9671 arrives at PSL at 18:36 Helsinki / 22:06 IST (live estimate, track 7).\nU 8573 leaves PSL at 18:38 Helsinki / 22:08 IST, in 10 min (track 3).\nTime to reach it after you arrive: 2 min.\n\nWe plan for 5 min here: about 3 min to change trains, plus 2 min to change platform (track 7 → 3).\nThese times are approximate: they vary from person to person and station to station.\n\nIf you don't make it: E 8577 leaves PSL at 18:48 Helsinki / 22:18 IST (track 3) and arrives at LPV at 18:57 Helsinki / 22:27 IST.\n\nChecked Thu 17 Dec 18:28 Helsinki / Thu 17 Dec 21:58 IST","to":"VERY_TIGHT","at":"18:28"},"3":{"subject":"Fog Mode: U 8573 has left PSL; next train E 8577","body":"U 8573 left PSL at 18:38 Helsinki / 22:08 IST, 2 min after you arrived. If you didn't make it, don't worry: the next train is below.\n\nR 9671 arrived at PSL at 18:36 Helsinki / 22:06 IST (actual time, track 7).\nU 8573 left PSL at 18:38 Helsinki / 22:08 IST (track 3).\n\nWe plan for 5 min here: about 3 min to change trains, plus 2 min to change platform (track 7 → 3).\nThese times are approximate: they vary from person to person and station to station.\n\nNext train: E 8577 leaves PSL at 18:48 Helsinki / 22:18 IST (track 3) and arrives at LPV at 18:57 Helsinki / 22:27 IST.\n\nChecked Thu 17 Dec 18:38 Helsinki / Thu 17 Dec 22:08 IST","to":"MISSED","at":"18:38"}};
+const ALERTS={"1":{"subject":"Railbridge: tight connection at PSL, 7 min to change","body":"Your connection at PSL is getting tight, but you can make it if you go straight to track 3.\n\nR 9671 arrives at PSL at 18:31 Helsinki / 22:01 IST (live estimate, track 7).\nU 8573 leaves PSL at 18:38 Helsinki / 22:08 IST, in 23 min (track 3).\nTime to reach it after you arrive: 7 min.\n\nWe plan for 5 min here: about 3 min to change trains, plus 2 min to change platform (track 7 → 3).\nThese times are approximate: they vary from person to person and station to station.\nThe latest update for R 9671 is 3 min old, so we added 1 min of caution.\n\nIf you don't make it: E 8577 leaves PSL at 18:48 Helsinki / 22:18 IST (track 3) and arrives at LPV at 18:57 Helsinki / 22:27 IST.\n\nChecked Thu 17 Dec 18:15 Helsinki / Thu 17 Dec 21:45 IST","to":"AT_RISK","at":"18:15"},"2":{"subject":"Railbridge: hurry at PSL, U 8573 leaves in 10 min","body":"Hurry: U 8573 leaves PSL in 10 min. You will have about 2 min to reach track 3, a little less than the ~3 min it usually takes. Go straight there.\n\nR 9671 arrives at PSL at 18:36 Helsinki / 22:06 IST (live estimate, track 7).\nU 8573 leaves PSL at 18:38 Helsinki / 22:08 IST, in 10 min (track 3).\nTime to reach it after you arrive: 2 min.\n\nWe plan for 5 min here: about 3 min to change trains, plus 2 min to change platform (track 7 → 3).\nThese times are approximate: they vary from person to person and station to station.\n\nIf you don't make it: E 8577 leaves PSL at 18:48 Helsinki / 22:18 IST (track 3) and arrives at LPV at 18:57 Helsinki / 22:27 IST.\n\nChecked Thu 17 Dec 18:28 Helsinki / Thu 17 Dec 21:58 IST","to":"VERY_TIGHT","at":"18:28"},"3":{"subject":"Railbridge: U 8573 has left PSL; next train E 8577","body":"U 8573 left PSL at 18:38 Helsinki / 22:08 IST, 2 min after you arrived. If you didn't make it, don't worry: the next train is below.\n\nR 9671 arrived at PSL at 18:36 Helsinki / 22:06 IST (actual time, track 7).\nU 8573 left PSL at 18:38 Helsinki / 22:08 IST (track 3).\n\nWe plan for 5 min here: about 3 min to change trains, plus 2 min to change platform (track 7 → 3).\nThese times are approximate: they vary from person to person and station to station.\n\nNext train: E 8577 leaves PSL at 18:48 Helsinki / 22:18 IST (track 3) and arrives at LPV at 18:57 Helsinki / 22:27 IST.\n\nChecked Thu 17 Dec 18:38 Helsinki / Thu 17 Dec 22:08 IST","to":"MISSED","at":"18:38"}};
 const FRAMES=new Set(["18:05", "18:08", "18:10", "18:12", "18:13", "18:15", "18:20", "18:21", "18:23", "18:26", "18:28", "18:29", "18:30", "18:32", "18:34", "18:36", "18:38"]);
 const LABEL={SAFE:"SAFE",AT_RISK:"AT RISK",VERY_TIGHT:"VERY TIGHT",MISSED:"MISSED"};
 const min=s=>{const[h,m]=s.split(":").map(Number);return h*60+m};

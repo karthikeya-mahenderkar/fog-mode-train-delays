@@ -1,13 +1,15 @@
 version = 0.1
 
 [default.deploy.parameters]
+# Kept as fog-mode (the app's old name): this stack is already deployed, and a new name would
+# make `sam deploy` create a second stack instead of updating it.
 stack_name = "fog-mode"
 resolve_s3 = true
 s3_prefix = "fog-mode"
 region = "eu-north-1"
 confirm_changeset = true
 capabilities = "CAPABILITY_IAM"
-parameter_overrides = "DigitrafficUser=\"fog-mode/0.1\""
+parameter_overrides = "DigitrafficUser=\"railbridge/0.1\""
 image_repositories = []
 
 [default.global.parameters]

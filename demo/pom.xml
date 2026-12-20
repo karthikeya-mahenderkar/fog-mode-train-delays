@@ -4,18 +4,18 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>fi.fogmode</groupId>
-        <artifactId>fog-mode</artifactId>
+        <groupId>app.railbridge</groupId>
+        <artifactId>railbridge</artifactId>
         <version>0.1.0-SNAPSHOT</version>
     </parent>
 
     <artifactId>demo</artifactId>
-    <name>Fog Mode :: demo</name>
+    <name>Railbridge :: demo</name>
     <description>Command-line demos (live ETA, journey check, replay, recorder).</description>
 
     <dependencies>
         <dependency>
-            <groupId>fi.fogmode</groupId>
+            <groupId>app.railbridge</groupId>
             <artifactId>data</artifactId>
         </dependency>
     </dependencies>
@@ -30,7 +30,7 @@
                         <phase>package</phase>
                         <goals><goal>shade</goal></goals>
                         <configuration>
-                            <finalName>fog-mode-demo</finalName>
+                            <finalName>railbridge-demo</finalName>
                             <createDependencyReducedPom>false</createDependencyReducedPom>
                             <filters>
                                 <filter>

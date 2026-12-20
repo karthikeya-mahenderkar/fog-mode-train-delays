@@ -4,11 +4,11 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>fi.fogmode</groupId>
-    <artifactId>fog-mode</artifactId>
+    <groupId>app.railbridge</groupId>
+    <artifactId>railbridge</artifactId>
     <version>0.1.0-SNAPSHOT</version>
     <packaging>pom</packaging>
-    <name>Fog Mode</name>
+    <name>Railbridge</name>
 
     <modules>
         <module>engine</module>
@@ -29,12 +29,12 @@
     <dependencyManagement>
         <dependencies>
             <dependency>
-                <groupId>fi.fogmode</groupId>
+                <groupId>app.railbridge</groupId>
                 <artifactId>engine</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
-                <groupId>fi.fogmode</groupId>
+                <groupId>app.railbridge</groupId>
                 <artifactId>data</artifactId>
                 <version>${project.version}</version>
             </dependency>

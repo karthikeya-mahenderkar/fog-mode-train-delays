@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fog Mode</title>
-  <meta name="description" content="Watches your train connection in Finland and tells you, calmly, if your change gets tight, with the next train if you miss it.">
+  <title>Railbridge</title>
+  <meta name="description" content="Watches your train connection in Finland or India and tells you, calmly, if your change gets tight, with the next trains if you can't make it.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Inter+Tight:wght@600;700&display=swap">
@@ -21,16 +21,16 @@
           <circle cx="8" cy="10" r="5.5" fill="none" stroke="currentColor" stroke-width="3"/>
           <circle cx="26" cy="10" r="5.5" fill="none" stroke="currentColor" stroke-width="3"/>
         </svg>
-        Fog Mode
+        Railbridge
       </a>
-      <span class="tag">Connection alerts for trains in Finland</span>
+      <span class="tag">Train connections in Finland and India</span>
     </div>
   </header>
   <div id="notices"></div>
   <main id="app" aria-live="polite"></main>
   <footer class="foot">
     <div class="wrap">
-      Live train data: Fintraffic Digitraffic. Times are shown in Helsinki time and IST. Change times are
+      Live train data: Fintraffic Digitraffic (Finland) and RailRadar (India, crowdsourced and approximate). Weather: Open-Meteo. Finnish times are shown in Helsinki time and IST, Indian times in IST. Change times are
       approximate: they vary from person to person and station to station.
     </div>
   </footer>

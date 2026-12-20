@@ -13,7 +13,7 @@ above the 3 min minimum: still AT_RISK). At 16:28 only 2 min are left (VERY_TIGH
 16:38, and only then is the connection MISSED.
 Expected alerts: AT_RISK at 16:15, VERY_TIGHT at 16:28, MISSED at 16:38.
 
-Train numbers are illustrative. Record a real trip with `./fog record ...`.
+Train numbers are illustrative. Record a real trip with `./railbridge record ...`.
 """
 import json
 from datetime import datetime, timedelta, timezone
